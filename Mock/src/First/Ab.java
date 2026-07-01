@@ -11,7 +11,6 @@ public class Ab {
          an.Day();
          an.Demo();
 	}
-
 }
 
 interface Animal{
